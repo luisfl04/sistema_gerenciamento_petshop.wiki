@@ -1,3 +1,5 @@
+# Tabela do Time
+
 | Nome       | Responsabilidade          | Email                          | Usuário GitHub           |
 |------------|---------------------------|--------------------------------|--------------------------|
 | Raimundo   | Scrum Master              | raimundo.silva@petshoppro.com  | raimundo_silva           |
