@@ -2,41 +2,36 @@
 
 ## 1 - Gerenciamento de Usuários
 
-| Identificador | Historias do Usuário | Prioridade | Tempo estimado |
+| Responsável | Historias do Usuário | Prioridade | Tempo estimado |
 | ---- | ----- | ----- | ----- |
-| 001 | Como administrador, quero cadastrar gerentes com informações como nome, CPF, telefone, email e endereço | Alta |
-| 002 | Como administrador, quero cadastrar veterinários com CRMV, nome, contato | Alta |
-| 003 | Como administrador, quero cadastrar funcionários com dados e credenciais | Media |
-| 004 | Como cliente, quero me registrar no sistema com meus dados pessoais | Alta |
+| Robson | Como administrador, quero cadastrar gerentes com informações como nome, CPF, telefone, email e endereço | Alta | 10 horas
+| Felipe | Como administrador, quero cadastrar veterinários com CRMV, nome, contato | Alta | 10 horas
+| Felipe | Como administrador, quero cadastrar funcionários com dados e credenciais | Media |10 horas
+| Maria | Como cliente, quero me registrar no sistema com meus dados pessoais | Alta | 10 horas
 
 ## 2 - Gerenciamento de Pets
 | Identificador | Historias do Usuário | Prioridade | Tempo estimado |
 | ---- | ----- | ----- | ----- |
-| 005 | Como cliente, quero cadastra meu pet com informações como nome, idade, peso | Alta |
-| 006 | Como cliente quero visualizar o histórico de serviço realizados no meu pet | Media |
+| Felipe | Como cliente, quero cadastra meu pet com informações como nome, idade, peso | Alta | 15 horas
+| Isabel e Junior | Como cliente quero visualizar o histórico de serviço realizados no meu pet | Media | 25 horas
 
 ## 3 - Agendamento e realizado de serviços
 | Identificador | Historias do Usuário | Prioridade | Tempo estimado |
 | ---- | ----- | ----- | ----- |
-| 007 | Como cliente quero agendar serviços como consultas, tosa, banhos e vacinações para meu pet | Alta |
-| 008 | Como gerente, quero visualizar a agenda dos veterinários para evitar conflitos| Media |
-| 009 | Como veterinário, quero registrar serviços realizados em cada pet | Alta | 
+| Helena | Como cliente quero agendar serviços como consultas, tosa, banhos e vacinações para meu pet | Alta | 7 horas
+| Raimundo | Como gerente, quero visualizar a agenda dos veterinários para evitar conflitos| Media | 8 horas
+| Junior | Como veterinário, quero registrar serviços realizados em cada pet | Alta | 10 horas
+| Felipe | Como cliente quero agendar serviços como consultas, tosa, banhos e vacinações para meu pet | Alta | 3 horas
+| Junior e Maria | Como gerente, quero visualizar a agenda dos veterinários para evitar conflitos| Media | 2 horas e meia
+| Luis | Como veterinário, quero registrar serviços realizados em cada pet | Alta | 1 hora e meia
+| Fabio | Como gerente, quero cadastrar produtos com nome, descrição, preço | Alta | 6 horas
+| Camila | Como gerente, quero gerenciar a quantidade de produtos no estoque | Alta |1 horas e 15 minutos
+| Felipe | Como cliente, quero solicitar devolução de produtos com justificativa | Media | 45 minutos
 
-## 4 - Gerenciamento de Produtos e estoque
+## 4 - Vendas e Financeiro 
 | Identificador | Historias do Usuário | Prioridade | Tempo estimado |
 | ---- | ----- | ----- | ----- |
-| 010 | Como gerente, quero cadastrar produtos com nome, descrição, preço | Alta |
-| 011 | Como gerente, quero gerenciar a quantidade de produtos no estoque | Alta |
-| 012 | Como cliente, quero solicitar devolução de produtos com justificativa | Media |
-
-## 5 - Vendas e Financeiro 
-| Identificador | Historias do Usuário | Prioridade | Tempo estimado |
-| ---- | ----- | ----- | ----- |
-| 013 | Como funcionário, quero registrar as vendas realizadas no sistema | Alta |
-| 014 | Como gerente, quero visualizar relatórios de ganhos e gastos mensais | Alta |
-
-## 6 - Controle de Entrada e saída de Funcionários
-| Identificador | Historias do Usuário | Prioridade | Tempo estimado |
-| ---- | ----- | ----- | ----- |
-| 015 | Como funcionário, quero registrar horários de entrada e saída no sistema | Alta | 
-| 016 | Como gerente, quero gerar relatórios de pontualidade dos funcionários | Media | 
+| Lucas | Como funcionário, quero registrar as vendas realizadas no sistema | Alta | 10 horas
+| Raimundo | Como gerente, quero visualizar relatórios de ganhos e gastos mensais | Alta | 10 horas
+| Felipe e robson | Como funcionário, quero registrar horários de entrada e saída no sistema | Alta | 10 horas 
+|  Helena | Como gerente, quero gerar relatórios de pontualidade dos funcionários | Media | 10 horas
